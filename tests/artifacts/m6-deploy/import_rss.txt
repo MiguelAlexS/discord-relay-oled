@@ -1,0 +1,9 @@
+python baseline                VmRSS   9708  anon   3980  file   5728  modules 32
++ json logging                 VmRSS  15252  anon   8884  file   6368  modules 71
++ asyncio (loads ssl)          VmRSS  25740  anon  16604  file   9136  modules 141
++ default SSL context          VmRSS  28652  anon  16612  file  12040  modules 141
++ aiohttp                      VmRSS  42336  anon  27064  file  15272  modules 292
++ aiohttp.web                  VmRSS  44504  anon  29232  file  15272  modules 310
++ PIL.Image                    VmRSS  46056  anon  29344  file  16712  modules 320
++ discord                      VmRSS  52784  anon  35880  file  16904  modules 425
++ relay.*                      VmRSS  53136  anon  36216  file  16920  modules 441

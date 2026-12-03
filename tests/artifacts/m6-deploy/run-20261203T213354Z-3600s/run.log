@@ -1,0 +1,7 @@
+2026-12-03T21:33:58Z preflight phone: 47,2303,0,Awake,0.5,416324,5,1
+2026-12-03T21:33:58Z preflight relay: {"gateway": "Live", "streams": 1}
+2026-12-03T21:33:58Z preflight page: {"state":"Watching","wakeLock":"Held","fullscreen":true,"visible":"visible"}
+2026-12-03T21:34:01Z brightness now 0.5
+Battery stats reset.
+2026-12-03T21:34:06Z batterystats reset; sampling every 60s for 3600s
+2026-12-03T22:34:16Z done: /d/Dev/Repos/discord-relay-oled/tests/artifacts/m6-deploy/run-20261203T213354Z-3600s

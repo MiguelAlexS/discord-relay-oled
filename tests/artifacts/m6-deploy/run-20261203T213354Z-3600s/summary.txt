@@ -1,0 +1,5 @@
+samples 61 over 3600 s
+battery 47% -> 44%, charge counter 2303 -> 2156 (drop 147, 147 per hour)
+chrome PSS kB: first 416090, last 399751, min 395322, max 417609
+relay VmRSS kB: min 55888, max 76460
+screen wake lock held in 61/61 samples, Awake 61/61, plugged 0/61, relay Live+1 61/61
