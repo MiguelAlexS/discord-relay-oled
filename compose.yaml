@@ -1,0 +1,22 @@
+services:
+  relay:
+    image: ghcr.io/miguelalexs/discord-relay-oled:${RELAY_TAG:-latest}
+    # Fallback: `docker compose up -d --build` builds this checkout instead of pulling.
+    build: .
+    pull_policy: missing
+    env_file: .env
+    # The container always listens on 8790 and caches in the volume, whatever .env says.
+    environment:
+      RELAY_HOST: 0.0.0.0
+      RELAY_PORT: "8790"
+      RELAY_CACHE_DIR: /cache
+    ports:
+      - "${RELAY_BIND:-0.0.0.0}:${RELAY_PORT:-8790}:8790"
+    volumes:
+      - cache:/cache
+    mem_limit: 160m
+    cpus: 0.5
+    restart: unless-stopped
+
+volumes:
+  cache:
